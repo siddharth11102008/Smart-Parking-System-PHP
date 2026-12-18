@@ -1,0 +1,14 @@
+# Raw database files
+parking_db/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+🎯 SMART PARKING SYSTEM – USER WISE.txt
+# Environment and local configuration
+.env
